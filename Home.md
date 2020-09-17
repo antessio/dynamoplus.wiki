@@ -1,4 +1,4 @@
-Welcome to the dynamoplus wiki!
+Welcome to the dynamoplus wiki.
 
 Dynamoplus is a serverless back-end written in python based on dynamodb. 
 
